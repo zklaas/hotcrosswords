@@ -13,13 +13,16 @@ pattern like "?A??E" is the AND of two ints and its count is one bit_count().
 from __future__ import annotations
 
 import os
+import sys
 import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 
 from hcw_model import ACROSS, DOWN, Entry, other, step
 
-SYSTEM_DICT = Path("/usr/share/dict")
+LINUX = sys.platform.startswith("linux")
+# Debian/Ubuntu's word lists; other systems have none of their own under these names.
+SYSTEM_DICT = Path("/usr/share/dict") if LINUX else None
 WORDS_DIR = Path(os.environ.get("HOT_CROSS_WORDS_WORDS")
                  or Path(__file__).resolve().parent / "words")
 
@@ -45,20 +48,22 @@ NO_WORDS_TEXT = (
     "Save them (your browser's Save Page As…, as plain text) in words/ as "
     "american-english.txt and british-english.txt. The lists are licensed separately "
     "by Kevin Atkinson under SCOWL's own licence (the notice at the top of each file); "
-    "they are not covered by Hot Cross Words' licence. On Debian or Ubuntu Linux, "
-    "sudo apt install wamerican wbritish puts them in /usr/share/dict instead. "
+    "they are not covered by Hot Cross Words' licence. {linux}"
     "Without word lists, Hot Cross Words still makes puzzles; only the dictionary "
     "suggestions are missing.")
 
 
 def no_words_text(page=WORDS_PAGE, american=LISTS["american-english"][1],
                   british=LISTS["british-english"][1]):
-    return NO_WORDS_TEXT.format(page=page, american=american, british=british)
+    linux = ("On Debian or Ubuntu, sudo apt install wamerican wbritish puts them in "
+             "/usr/share/dict instead. " if LINUX else "")
+    return NO_WORDS_TEXT.format(page=page, american=american, british=british, linux=linux)
 
 
 def find_list(name):
     """Where the word list `name` is (system first, then words/), or None."""
-    for p in (SYSTEM_DICT / name, WORDS_DIR / f"{name}.txt", WORDS_DIR / name):
+    places = [SYSTEM_DICT / name] if SYSTEM_DICT else []
+    for p in places + [WORDS_DIR / f"{name}.txt", WORDS_DIR / name]:
         if p.is_file():
             return str(p)
     return None

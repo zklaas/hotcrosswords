@@ -33,7 +33,7 @@ sys.path.insert(0, str(HERE))
 import hcw_claude  # noqa: E402
 import hcw_dict  # noqa: E402
 import hcw_pdf  # noqa: E402
-from hcw_paths import CONFIG_DIR, DOCS_DIR, MONO, WINDOWS, font  # noqa: E402
+from hcw_paths import CONFIG_DIR, DOCS_DIR, MONO, font  # noqa: E402
 from hcw_model import ACROSS, DOWN, MAX_SIZE, Entry, Puzzle, line_cells, other, step  # noqa: E402
 
 APP = "Hot Cross Words"
@@ -1618,12 +1618,6 @@ def main():
         import subprocess
         sys.exit(subprocess.call([sys.executable, str(HERE / "_hcw_check.py"), *sys.argv[2:]]))
     os.environ.setdefault("RESOURCE_NAME", "hot-cross-words")
-    if WINDOWS:            # its own taskbar button and icon, not pythonw's
-        try:
-            import ctypes
-            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("HotCrossWords")
-        except (AttributeError, OSError):
-            pass
     app = QApplication(sys.argv)
     app.setApplicationName(APP)
     app.setDesktopFileName("hot-cross-words")

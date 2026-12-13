@@ -3,7 +3,7 @@
 <!-- classifier:ai-notice -->
 > **Vibe-coded:** made by Zachary Klaas with Claude (an artificial intelligence system made by Anthropic) writing the code. See the AI disclosure in [LICENSE](LICENSE).
 
-A crossword puzzle creator (PyQt6). Run it as `hot-cross-words [PUZZLE.json]`.
+A crossword puzzle creator (PyQt6).
 
 - **Grid**: set the squares across and down (File ▸ New puzzle…, Puzzle ▸ Grid size…). Drag along a
   row or column (or Shift+click) to select squares; black out the ones you won't use (Ctrl+B, or "."
@@ -55,6 +55,8 @@ an answer only fills squares the grid leaves empty.
   ranking, build-off suggestions; `hcw_pdf.py` PDF; `hcw_claude.py` + `hcw_signin.py` Claude client
   and sign-in; `_hcw_check.py` offline checks (`hot-cross-words --check`, temporary HOME, stand-in
   launcher); `make_icon.py` the icon.
+- `examples/` an example puzzle by Zachary Klaas, *Canadian Puns* (15×15, 51 words): open
+  `canadian-puns.json` with File ▸ Open; `canadian-puns - puzzle and solution.pdf` is its PDF.
 - `words/` where downloaded word lists go (`american-english.txt`, `british-english.txt`); none are included.
 - Settings: `~/.config/hot-cross-words/settings.json` (Windows `%APPDATA%\HotCrossWords`, macOS
   `~/Library/Application Support/HotCrossWords`). Claude requests: `~/.local/share/hot-cross-words/claude`
@@ -71,5 +73,7 @@ suggestions also need Docker (Docker Desktop on Windows and macOS) and a Claude 
 - **Windows** (in PowerShell, in this folder): `powershell -ExecutionPolicy Bypass -File install.ps1`.
   See [WINDOWS.md](WINDOWS.md).
 - **macOS** (in Terminal, in this folder): `bash install-macos.sh`. See [MACOS.md](MACOS.md).
+
+Then run it as `hot-cross-words`, or `hot-cross-words PUZZLE.json` to open a puzzle.
 
 If something doesn't work, please write to zklaastest-testing@yahoo.com.

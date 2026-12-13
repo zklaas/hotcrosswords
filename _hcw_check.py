@@ -123,6 +123,9 @@ def main():
     check("dictionary loaded", len(ix) > 30000, str(len(ix)))
     check("dictionary fast", time.time() - t < 5)
     check("no names by default", "PARIS" not in ix)
+    ex = Puzzle.from_json((HERE / "examples" / "canadian-puns.json").read_text(encoding="utf-8"))
+    check("example puzzle opens", (ex.width, ex.height) == (15, 15) and len(ex.entries) == 51,
+          f"{ex.width}x{ex.height} {len(ex.entries)}")
     # word lists are not shipped: words/ holds downloads, with SCOWL's notice header
     check("no word lists shipped", not list((HERE / "words").glob("*english*"))
           and not (HERE / "data").exists())

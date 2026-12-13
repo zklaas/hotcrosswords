@@ -461,6 +461,8 @@ class SigninSession:
 
     def start(self):
         """Start Claude on /login; return the sign-in link."""
+        if WINDOWS:            # no pseudo-terminal there: Windows signs in with ConsoleSession
+            raise RuntimeError("On Windows, sign in through the Claude console window.")
         import fcntl
         import pty
         import termios

@@ -1,0 +1,487 @@
+{
+  "format": "hot-cross-words",
+  "version": 1,
+  "title": "Canadian Puns",
+  "author": "Zachary Klaas",
+  "theme": "",
+  "width": 15,
+  "height": 15,
+  "grid": [
+    "OPERA###TUT#MOS",
+    "###EXORCISE#E#A",
+    "#MANE###MAE#T#S",
+    "#ISA##NUB#TWERK",
+    "UNCLEGONISH#R#T",
+    "#I####ROT#####H",
+    "#VELVET##MURMUR",
+    "#AREA#HALO##A#O",
+    "#N##I#W##N##L#W",
+    "#C#UNKEMPTVILLE",
+    "#O####S##FARROW",
+    "QUARTET#CANTATA",
+    "UV#UA##G#K##TIN",
+    "IE#NC#MAKEITSO#",
+    "TREETOPS#####NI"
+  ],
+  "words": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "length": 5,
+      "answer": "OPERA",
+      "clue": "Both the Marx Brothers and Queen had a night at one of these."
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 0,
+      "col": 8,
+      "length": 3,
+      "answer": "TUT",
+      "clue": "What to say if you're British and you want people to think nothing of it, or if you see a young pharaoh."
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 0,
+      "col": 12,
+      "length": 3,
+      "answer": "MOS",
+      "clue": "Mr. Def, or Eisley."
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "length": 8,
+      "answer": "EXORCISE",
+      "clue": "Demonic aerobics are necessary because demons need the..."
+    },
+    {
+      "number": 10,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "length": 4,
+      "answer": "MANE",
+      "clue": "Horse hair."
+    },
+    {
+      "number": 12,
+      "direction": "across",
+      "row": 2,
+      "col": 8,
+      "length": 3,
+      "answer": "MAE",
+      "clue": "Early film buxomy blonde (no relation to 14 down)."
+    },
+    {
+      "number": 13,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "length": 3,
+      "answer": "ISA",
+      "clue": "Green iguana friend of Dora and Boots."
+    },
+    {
+      "number": 14,
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "length": 3,
+      "answer": "NUB",
+      "clue": "Most important part of a problem; alternatively, a lump."
+    },
+    {
+      "number": 16,
+      "direction": "across",
+      "row": 3,
+      "col": 10,
+      "length": 5,
+      "answer": "TWERK",
+      "clue": "A gyrating dance move involving the gluteus maximus."
+    },
+    {
+      "number": 17,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "length": 11,
+      "answer": "UNCLEGONISH",
+      "clue": "Husband of a Nova Scotia town?"
+    },
+    {
+      "number": 18,
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "length": 3,
+      "answer": "ROT",
+      "clue": "What you do in a cell, or your teeth do in your mouth."
+    },
+    {
+      "number": 19,
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "length": 6,
+      "answer": "VELVET",
+      "clue": "National for Elizabeth Taylor, a revolution for Václav Havel."
+    },
+    {
+      "number": 23,
+      "direction": "across",
+      "row": 6,
+      "col": 9,
+      "length": 6,
+      "answer": "MURMUR",
+      "clue": "First full-length album by R.E.M."
+    },
+    {
+      "number": 25,
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "length": 4,
+      "answer": "AREA",
+      "clue": "A 2d slice out of a 3d volume"
+    },
+    {
+      "number": 26,
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "length": 4,
+      "answer": "HALO",
+      "clue": "A visible aura around the head."
+    },
+    {
+      "number": 27,
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "length": 12,
+      "answer": "UNKEMPTVILLE",
+      "clue": "Maybe this Ontario town should tend better to grooming?"
+    },
+    {
+      "number": 31,
+      "direction": "across",
+      "row": 10,
+      "col": 9,
+      "length": 6,
+      "answer": "FARROW",
+      "clue": "Rosemary's Baby actress."
+    },
+    {
+      "number": 32,
+      "direction": "across",
+      "row": 11,
+      "col": 0,
+      "length": 7,
+      "answer": "QUARTET",
+      "clue": "Barbershop singers often form one of these."
+    },
+    {
+      "number": 35,
+      "direction": "across",
+      "row": 11,
+      "col": 8,
+      "length": 7,
+      "answer": "CANTATA",
+      "clue": "Vocal music selection with instrumental accompaniment."
+    },
+    {
+      "number": 36,
+      "direction": "across",
+      "row": 12,
+      "col": 0,
+      "length": 2,
+      "answer": "UV",
+      "clue": "Abbreviation for a dangerous kind of light ray, from which a cream provides special protection."
+    },
+    {
+      "number": 37,
+      "direction": "across",
+      "row": 12,
+      "col": 3,
+      "length": 2,
+      "answer": "UA",
+      "clue": "Abbreviation for the film company founded by Mary Pickford, Douglas Fairbanks, D. W. Griffith and Charlie Chaplin."
+    },
+    {
+      "number": 39,
+      "direction": "across",
+      "row": 12,
+      "col": 12,
+      "length": 3,
+      "answer": "TIN",
+      "clue": "Combining things with this metallic element would render it Sn-ide, if one goes by the periodic table."
+    },
+    {
+      "number": 40,
+      "direction": "across",
+      "row": 13,
+      "col": 0,
+      "length": 2,
+      "answer": "IE",
+      "clue": "Latin abbreviation for \"that is\"."
+    },
+    {
+      "number": 41,
+      "direction": "across",
+      "row": 13,
+      "col": 3,
+      "length": 2,
+      "answer": "NC",
+      "clue": "The American film rating between R and X, only allowing 17 year olds or older entry."
+    },
+    {
+      "number": 42,
+      "direction": "across",
+      "row": 13,
+      "col": 6,
+      "length": 8,
+      "answer": "MAKEITSO",
+      "clue": "Affirmative three-word command of Jean-Luc Picard."
+    },
+    {
+      "number": 43,
+      "direction": "across",
+      "row": 14,
+      "col": 0,
+      "length": 8,
+      "answer": "TREETOPS",
+      "clue": "If you want your baby to go rock-a-bye, this is the place to do it."
+    },
+    {
+      "number": 44,
+      "direction": "across",
+      "row": 14,
+      "col": 13,
+      "length": 2,
+      "answer": "NI",
+      "clue": "Word the Monty Python knights say."
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "length": 5,
+      "answer": "RENAL",
+      "clue": "Pertaining to the kidneys."
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "length": 3,
+      "answer": "AXE",
+      "clue": "Reputedly, Elizabeth Borden took one of these and gave her mother forty whacks."
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "length": 6,
+      "answer": "TIMBIT",
+      "clue": "Canadian breakfast pastry fragment."
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "length": 3,
+      "answer": "USA",
+      "clue": "Formed from 13 independent colonial provinces."
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 0,
+      "col": 10,
+      "length": 5,
+      "answer": "TEETH",
+      "clue": "This doctor was well known for his electric mayhem."
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 0,
+      "col": 12,
+      "length": 5,
+      "answer": "METER",
+      "clue": "Standard unit of distance."
+    },
+    {
+      "number": 8,
+      "direction": "down",
+      "row": 0,
+      "col": 14,
+      "length": 13,
+      "answer": "SASKTHROWEWAN",
+      "clue": "The other word's for a reception, this is for when the Roughriders want to make connect for the reception?"
+    },
+    {
+      "number": 10,
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "length": 13,
+      "answer": "MINIVANCOUVER",
+      "clue": "Middle-class parents probably will drive their families all around British Columbia in one?"
+    },
+    {
+      "number": 11,
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "length": 3,
+      "answer": "ASC",
+      "clue": "Opposite direction from DESC."
+    },
+    {
+      "number": 14,
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "length": 9,
+      "answer": "NORTHWEST",
+      "clue": "Kim Kardashian daughter that has her own territories?"
+    },
+    {
+      "number": 15,
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "length": 3,
+      "answer": "UNO",
+      "clue": "Card game responsible for many reversals, unless you can skip them."
+    },
+    {
+      "number": 20,
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "length": 2,
+      "answer": "ER",
+      "clue": "1990s Chicago hospital drama."
+    },
+    {
+      "number": 21,
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "length": 2,
+      "answer": "LE",
+      "clue": "French determinative article."
+    },
+    {
+      "number": 22,
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "length": 4,
+      "answer": "VAIN",
+      "clue": "You probably think this clue is about you.  Don't you?  Don't you?!"
+    },
+    {
+      "number": 23,
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "length": 8,
+      "answer": "MONTFAKE",
+      "clue": "Not genuinely the metropolis along the St. Lawrence?"
+    },
+    {
+      "number": 24,
+      "direction": "down",
+      "row": 6,
+      "col": 12,
+      "length": 8,
+      "answer": "MALLRATS",
+      "clue": "Second movie directed by Kevin Smith."
+    },
+    {
+      "number": 28,
+      "direction": "down",
+      "row": 9,
+      "col": 10,
+      "length": 3,
+      "answer": "VAN",
+      "clue": "Chris Farley had one \"down by the river\"."
+    },
+    {
+      "number": 29,
+      "direction": "down",
+      "row": 9,
+      "col": 11,
+      "length": 3,
+      "answer": "IRT",
+      "clue": "This network supplies the 2, 3, 4 and 5 subway lines in Brooklyn."
+    },
+    {
+      "number": 30,
+      "direction": "down",
+      "row": 9,
+      "col": 13,
+      "length": 6,
+      "answer": "LOTION",
+      "clue": "It puts this on its skin, or else it gets the hose again."
+    },
+    {
+      "number": 32,
+      "direction": "down",
+      "row": 11,
+      "col": 0,
+      "length": 4,
+      "answer": "QUIT",
+      "clue": "There is no \"I\" in team, but there is an \"I\" in what you might do from the team."
+    },
+    {
+      "number": 33,
+      "direction": "down",
+      "row": 11,
+      "col": 3,
+      "length": 4,
+      "answer": "RUNE",
+      "clue": "Ancient Germanic written marking."
+    },
+    {
+      "number": 34,
+      "direction": "down",
+      "row": 11,
+      "col": 4,
+      "length": 4,
+      "answer": "TACT",
+      "clue": "What I would not be demonstrating if I said you will never solve this puzzle."
+    },
+    {
+      "number": 38,
+      "direction": "down",
+      "row": 12,
+      "col": 7,
+      "length": 3,
+      "answer": "GAS",
+      "clue": "Not a liquid, not a solid"
+    },
+    {
+      "number": 42,
+      "direction": "down",
+      "row": 13,
+      "col": 6,
+      "length": 2,
+      "answer": "MP",
+      "clue": "Abbreviation for a legislator or for an army security guard."
+    }
+  ]
+}
