@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+words/*.txt
+!words/README.txt
+words/american-english
+words/british-english
+
+# Kept out of releases by Classifier (provenance)
+.classifier-review/
